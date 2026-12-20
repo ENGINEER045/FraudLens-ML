@@ -1,0 +1,40 @@
+*{box-sizing:border-box}
+:root{--ink:#112b36;--soft:#526875;--green:#006c58;--line:#dfe7eb}
+body{margin:0;background:#f3f6f8;color:var(--ink);font:15px/1.5 "Segoe UI",Arial,sans-serif;font-variant-numeric:tabular-nums}
+.wrap{width:min(1140px,94%);margin:auto}
+header{background:#102a35;color:white}
+.top,.row,.title,.brand,nav,.legend{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.top,.row,.title{justify-content:space-between}
+.top{min-height:76px}.brand{font-weight:700;font-size:23px;letter-spacing:-.8px;gap:10px}
+button,.button{font:600 14px "Segoe UI",Arial,sans-serif;cursor:pointer;background:white;color:var(--ink);border:1px solid #cedbe1;border-radius:9px;padding:11px 16px;text-decoration:none}
+button:hover,.button:hover{border-color:var(--green);color:var(--green)}
+button:disabled{opacity:.5;cursor:wait}
+nav button{background:none;border-color:transparent;color:#c3d2da}
+nav button:hover,nav button.active{background:#254653;color:white;border-color:transparent}
+.tag,.selected,.chip{font-size:12px;font-weight:600;padding:5px 10px;border-radius:20px;white-space:nowrap}
+.tag{color:#93efcb;background:#184743}.chip{color:#45616c;background:#edf3f6}.selected{background:#d9f6ec;color:var(--green);margin-left:8px}
+.title{margin:32px 0 24px}.eyebrow{letter-spacing:1.7px;font-size:11px;font-weight:700;color:var(--green)}
+h1,h2,p{margin:0}h1{font-size:clamp(26px,3.1vw,35px);letter-spacing:-1px}h2{font-size:18px;letter-spacing:-.4px}
+p,small,.legend,.label,footer{color:var(--soft)}p{font-size:14px;margin-top:6px}small{font-size:13px}
+.cards,.grid,.matrix,.inputs{display:grid;gap:18px;grid-template-columns:repeat(2,minmax(0,1fr))}
+.cards{grid-template-columns:repeat(4,1fr)}.grid{grid-template-columns:1.25fr 1fr}
+article{border:1px solid var(--line);border-radius:16px;padding:22px;background:white;margin-bottom:18px;box-shadow:0 2px 4px #12384704;min-width:0}
+.label{font-weight:600;font-size:14px}strong{font-size:34px;display:block;letter-spacing:-1px;margin:2px 0}
+.cards article:first-child{background:#103b40;color:white}.cards article:first-child .label,.cards article:first-child small{color:#c0dfdf}
+.legend{margin:14px 0;font-size:13px;gap:8px}.legend i{width:18px;border-top:3px solid #00876f}.legend b{color:#e87936}
+article svg{width:100%;display:block}text{fill:#506975;font-size:11px}
+.matrix{gap:10px;margin:21px 0 16px}.matrix div{padding:16px;border-radius:11px;font-size:14px}.matrix strong{font-size:28px}
+.good{background:#e2f7ef;color:#006554}.bad{background:#fff0e6;color:#9e430f}
+.scroll{overflow:auto}table{width:100%;border-collapse:collapse;font-size:14px;white-space:nowrap;margin:13px 0}
+th,td{text-align:left;padding:12px;border-bottom:1px solid var(--line)}th{color:var(--soft);background:#f6f9fa;font-size:13px}
+footer{padding:6px 0 28px;font-size:13px}
+.inputs{margin:23px 0}label{font-size:13px;font-weight:600;color:#405a69}
+input,select{display:block;width:100%;padding:11px;font:15px "Segoe UI",Arial,sans-serif;border:1px solid #c3d2d8;border-radius:8px;background:#fbfcfd;color:var(--ink);margin-top:6px}
+.primary{background:var(--green);color:white;border:0}.primary:hover{color:white;background:#075246}
+.formgrid{grid-template-columns:1.6fr 1fr;align-items:start}.decision p{margin:18px 0}.decision #message{font-size:17px;font-weight:600}
+.bar{height:12px;background:#e2e9ee;border-radius:12px;position:relative;margin:12px 0 16px}.bar div{height:100%;border-radius:inherit;background:#07846a}.bar i{position:absolute;top:-4px;width:2px;height:20px;background:#0f2a35}
+#upload{margin:20px 0}#file{max-width:500px}
+@media(max-width:900px){.top{padding:14px 0}nav{order:3;width:100%;gap:4px}nav button{padding:9px}.grid,.formgrid{grid-template-columns:1fr}.cards{grid-template-columns:1fr 1fr}.grid,.cards{row-gap:0}article{padding:16px}}
+@media(max-width:540px){.inputs{grid-template-columns:1fr}.cards{gap:0 8px}.cards article{padding:12px}strong{font-size:27px}nav button{font-size:12px;padding:8px 6px}.brand{font-size:20px}.tag{font-size:11px}.matrix div{padding:10px}}
+.sim{margin:18px 0}.sim input{flex:1;min-width:150px;accent-color:#00876f;padding:0}.sim label{min-width:94px}
+.totals{background:#f1f7f7;padding:14px;border-radius:10px;font-size:14px}
